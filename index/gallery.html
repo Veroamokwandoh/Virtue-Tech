@@ -1,0 +1,226 @@
+<!-- gallery.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Virtue Tech Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="../style/styles.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="home.html">
+          <img src="../images/logo.png" alt="VirtueTech logo" class="logo-img" />
+          <span class="logo-text">Virtue<span>Tech</span></span>
+        </a>
+      </div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero enhanced-hero">
+      <div class="hero-decorative"></div>
+      <div class="container">
+        <div class="hero-content-wrapper">
+          <div class="hero-tag-wrapper">
+            <span class="hero-tag-badge"><i class="fas fa-images"></i> Project Portfolio</span>
+          </div>
+          <h1>Our <span>Gallery</span></h1>
+          <p class="hero-subtitle">Explore our recent projects in construction, security, and aluminum works</p>
+          <div class="hero-gallery-intro">
+            <p>Showcasing excellence through real-world results and completed projects</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="gallery-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="construction">Construction</button>
+          <button class="filter-btn" data-filter="security">Security</button>
+          <button class="filter-btn" data-filter="aluminum">Aluminum</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item" data-category="construction">
+            <div class="gallery-image">
+                    <img src="/images/sky.jpg" alt="Commercial Building" />
+              <div class="gallery-overlay">
+                <h4>Modern Residential Complex</h4>
+                <p>Completed 2024</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="construction">
+            <div class="gallery-image">
+                    <img src="/images/const1.jpg" alt="Commercial Building" />
+                  <div class="gallery-overlay">
+                <h4>Commercial Building</h4>
+                <p>Completed 2023</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="security">
+            <div class="gallery-image">
+                    <img src="/images/cam2.png" alt="CCTV Installation" />
+              <div class="gallery-overlay">
+                <h4>CCTV Installation</h4>
+                <p>Security system for school</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="aluminum">
+            <div class="gallery-image">
+                    <img src="/images/alu.jpg" alt="Custom Aluminum Doors" />
+              <div class="gallery-overlay">
+                <h4>Custom Aluminum Doors</h4>
+                <p>Residential installation</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="construction">
+            <div class="gallery-image">
+                    <img src="/images/door.png" alt="Commercial Building" />
+              <div class="gallery-overlay">
+                <h4>Renovation Project</h4>
+                <p>Interior finishing</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="security">
+            <div class="gallery-image">
+                    <img src="/images/const3.jpg" alt="Access Control System"/>
+              <div class="gallery-overlay">
+                <h4>Access Control System</h4>
+                <p>Commercial installation</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="aluminum">
+            <div class="gallery-image">
+                    <img src="/images/cam.jpg" alt="Aluminum Windows" />
+              <div class="gallery-overlay">
+                <h4>Aluminum Windows</h4>
+                <p>Energy-efficient design</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="construction">
+            <div class="gallery-image">
+                    <img src="/images/const.jpg" alt="Architectural Design" />
+              <div class="gallery-overlay">
+                <h4>Architectural Design</h4>
+                <p>Modern office complex</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="security">
+            <div class="gallery-image">
+                    <img src="/images/cam1.jpg" alt="Electric Fencing" />
+              <div class="gallery-overlay">
+                <h4>Electric Fencing</h4>
+                <p>Perimeter security</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section section-padding">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-content">
+            <span class="cta-tag"><i class="fas fa-camera"></i> view more</span>
+            <h2>See our work in person</h2>
+            <p>Contact us to arrange a site visit or view our portfolio of completed projects.</p>
+            <div class="cta-buttons">
+              <a href="contact.html" class="btn btn-primary btn-large"><i class="fas fa-paper-plane"></i> Contact us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <a href="home.html">
+              <img src="../images/logo.png" alt="VirtueTech logo" class="logo-img" />
+              <span class="logo-text">Virtue<span>Tech</span></span>
+            </a>
+          </div>
+          <p>Construction · Security · Aluminum · Design. We build and protect what matters.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-services">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Construction</a></li>
+            <li><a href="services.html">Security systems</a></li>
+            <li><a href="services.html">Aluminum works</a></li>
+            <li><a href="services.html">Architectural design</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get in touch</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> East Legon, Accra</li>
+            <li><i class="fas fa-phone-alt"></i> +233 548 790 924</li>
+            <li><i class="fas fa-envelope"></i> info@virtueghana.com</li>
+            <li><i class="fas fa-clock"></i> Mon–Sat: 8am – 6pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Virtue Tech Solutions. All rights reserved.</p>
+        <p><a href="#">Privacy policy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
